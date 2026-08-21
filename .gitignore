@@ -1,0 +1,50 @@
+# Binaries
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+*.out
+*.app
+
+# Build directories
+build/
+dist/
+.build/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.vcxproj.user
+
+# Dependencies
+*.a
+*.lib
+
+# Data directories
+.poysa/
+datadir/
+
+# Compiled Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Documentation
+docs/_build/
+
+# OS
+.DS_Store
+Thumbs.db
